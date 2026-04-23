@@ -1,0 +1,29 @@
+{
+    "manifest_version": 3,
+    "name": "Gemini Custom AI",
+    "version": "1.0.0",
+    "description": "Interactive Gemini 3.1 interface with Google Search Grounding.",
+    "icons": {
+        "16": "icon16.png",
+        "48": "icon48.png",
+        "128": "icon128.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icon16.png"
+    },
+    "host_permissions": [
+        "https://generativelanguage.googleapis.com/v1beta/*"
+    ],
+    "permissions": [
+        "storage",
+        "offscreen" 
+    ],
+    "content_security_policy": {
+        "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+    },
+    "web_accessible_resources": [{
+        "resources": ["assets/audio/mic.mp3"],
+        "matches": ["<all_urls>"]
+    }]
+}

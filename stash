@@ -1,0 +1,7 @@
+"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAm2LTW//zvYclFZIteC338fd+HS2RVhFVLmZXUGf5+++uKEv3kwNyXdIKvN4VCgQEN00oLaCB+rHgCFJO8M/nK8yn4X/6if02F4rgXtSShNWiUAXIM85h3fE+0LfBCL6SIhP9sOF4oOK2jqeTYhaYwqcf0AlcOT524WmGd8UhBal/QkUyPv/zJOirYY0KorWxK+Cr02I09p+QhYcGagV0AUkP/T6T037iLgnkVHUt+7K+bBhWdiiBZCJJnredYqgxjc08NcabLjdF8sYcTJRkaY6vfnPlvp2DnRlH3ZhFGucJFRkfwd+PCyPiuGvEVHavMnfAYQe6KdJyQKe29pv7kQIDAQAB",
+"oauth2": {
+    "client_id": "667340235047-s8o0fpogoaare01269snks9bhnlir52m.apps.googleusercontent.com",
+    "scopes": [
+        "openid", "email", "profile"
+    ]
+},
